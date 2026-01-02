@@ -43,7 +43,7 @@ class DocumentProcessor:
                         
                     content = " ".join(matched_text_list)
                     element = TextElement(bbox, page_num, content, label)
-                
+                    
                 if element:
                     page_obj.add_element(element)
             

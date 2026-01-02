@@ -30,7 +30,7 @@ class TextElement(BaseElement):
             return f"# {self.content}\n"
         if self.category in ("figure_caption", "table_caption", "table_footnote"):
             return f'<PAD><div style="text-align: center;">{self.content}</div><PAD>\n'
-        return f"{self.content}\n"
+        return f"{self.content}\n\n"
 
     def to_dict(self):
         return {"type": "text", "bbox": self.bbox, "content": self.content, "category": self.category}
